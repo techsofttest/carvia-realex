@@ -6,10 +6,10 @@ import { IconGlobe, IconShield, IconTrendingUp, IconPackage, IconArrowRight } fr
 import { BlurReveal } from "@/components/ui/ScrollReveal";
 
 const features = [
-  { icon: IconGlobe, title: "Global Network", desc: "Direct connections across 40+ countries with local expertise in every region." },
-  { icon: IconShield, title: "Quality Assured", desc: "Rigorous inspection protocols and compliance with international standards." },
-  { icon: IconTrendingUp, title: "Scalable Logistics", desc: "Infrastructure built to grow alongside your business, from pilot orders to enterprise volume." },
-  { icon: IconPackage, title: "End-to-End Service", desc: "From farm gate or factory floor to the final destination — one partner, zero handoff friction." },
+  { icon: IconGlobe, title: "Global Buyer Network", desc: "We connect exporters with verified buyers and importers across 40+ countries in Asia, Europe, the Middle East, and the Americas." },
+  { icon: IconShield, title: "Export Compliance", desc: "Full compliance with APEDA, MPEDA, FSSAI, and international import regulations — certifications handled for every shipment." },
+  { icon: IconTrendingUp, title: "Premium Quality Assurance", desc: "Rigorous multi-stage quality inspection from source to port — only the finest produce and products carry our name." },
+  { icon: IconPackage, title: "Direct Source to Export", desc: "Straight from verified farms, fisheries, and artisan workshops — eliminating middlemen for better quality and competitive pricing." },
 ];
 
 export function WhyChooseUs() {
@@ -25,7 +25,7 @@ export function WhyChooseUs() {
         {/* Centered Section Header */}
         <BlurReveal className="text-center max-w-2xl mx-auto mb-16">
           <h2 className="text-3xl lg:text-4xl font-bold leading-tight">
-            Why Carvia Realex
+            Why Export with Carvia Realex
           </h2>
         </BlurReveal>
 
@@ -45,7 +45,7 @@ export function WhyChooseUs() {
         {/* Centered CTA Trigger */}
         <BlurReveal delay={0.4} className="flex justify-center mt-16">
           <Button onClick={() => scrollTo("#contact")} variant="primary" className="hover:gap-4 transition-all">
-            Start Shipping <IconArrowRight className="w-5 h-5" />
+            Start Exporting <IconArrowRight className="w-5 h-5" />
           </Button>
         </BlurReveal>
 

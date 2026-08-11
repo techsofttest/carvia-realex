@@ -27,10 +27,10 @@ export default function Home() {
       />
       <main className="relative z-10">
         <Hero />
+        <Products />
         <Stats />
         <About />
         <Process />
-        <Products />
         <WhyChooseUs />
         <Testimonials />
         {/* <Partners /> */}

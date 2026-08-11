@@ -7,22 +7,22 @@ import { IconChevronLeft, IconChevronRight, IconArrowRight } from "@/components/
 
 const heroSlides = [
   {
-    img: "/hero/h1.png",
-    title: "Bridging Markets.",
-    highlight: "Delivering Trust.",
-    desc: "Carvia Realex connects premium raw materials to global markets with end-to-end logistics and real-time tracking."
+    img: "/home-hero/h1.png",
+    title: "Farm-Fresh Quality.",
+    highlight: "Exported Worldwide.",
+    desc: "Premium rice, spices, pulses, fresh fruits & vegetables — sourced directly from verified farms and delivered to global markets with full export compliance."
   },
   {
-    img: "/hero/h2.png",
-    title: "Global Reach.",
-    highlight: "Local Expertise.",
-    desc: "From farm gate to final destination — we manage every handoff with precision across 40+ countries."
+    img: "/home-hero/h2.png",
+    title: "Ocean's Finest.",
+    highlight: "Across Every Ocean.",
+    desc: "Frozen shrimp, fish, crab, squid & cuttlefish processed to the highest international food safety standards, shipped fresh to your destination."
   },
   {
-    img: "/hero/h3.png",
-    title: "Quality Assured.",
-    highlight: "Every Shipment.",
-    desc: "Rigorous inspection protocols and compliance with international food safety and trade standards."
+    img: "/home-hero/h3.png",
+    title: "Crafted with Precision.",
+    highlight: "Cherished Globally.",
+    desc: "Exquisite wooden handicrafts, brass items, bamboo products and decorative pieces — artisanal excellence delivered to discerning buyers worldwide."
   }
 ];
 
@@ -61,17 +61,24 @@ export function Hero() {
       <div className="relative z-20 h-full flex items-center max-w-7xl mx-auto px-6 lg:px-8 pt-20">
         <div className="max-w-3xl">
           {heroSlides.map((slide, idx) => (
-            <div key={idx} className={`${idx === heroCarousel.current ? "block" : "hidden"}`}>
+            <div key={idx} className={`transition-opacity duration-700 ${idx === heroCarousel.current ? "block opacity-100" : "hidden opacity-0"}`}>
+              {/* Category Badge */}
               <h1 className="text-white text-4xl md:text-5xl lg:text-6xl font-semibold leading-[1.05] tracking-tight mb-8">
                 {slide.title}<br />
                 <span className="text-white">{slide.highlight}</span>
               </h1>
+              {/* <p className="text-white/75 text-base md:text-lg leading-relaxed mb-8 max-w-xl">
+                {slide.desc}
+              </p> */}
             </div>
           ))}
 
-          <div className="flex">
-            <Button onClick={() => scrollTo("#contact")} variant="primary" className="hover:gap-4 transition-all">
-              Get a Free Quote <IconArrowRight className="w-5 h-5" />
+          <div className="flex gap-4">
+            <Button onClick={() => scrollTo("#services")} variant="primary" className="hover:gap-4 transition-all">
+              Explore Products <IconArrowRight className="w-5 h-5" />
+            </Button>
+            <Button onClick={() => scrollTo("#contact")} variant="outline" className="text-white border-white/40 hover:bg-white/10">
+              Request a Quote
             </Button>
           </div>
         </div>

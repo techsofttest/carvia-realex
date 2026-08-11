@@ -8,45 +8,45 @@ import { BlurReveal } from "@/components/ui/ScrollReveal";
 
 const testimonials = [
   {
-    quote: "Carvia Realex reduced our shipping time by 34% and eliminated customs delays entirely. Their agricultural export expertise is unmatched.",
+    quote: "Carvia Realex has been our go-to supplier for basmati rice and premium spices. Their export quality and documentation are impeccable — zero issues at customs, ever.",
     name: "Arjun Mehta",
     role: "Director",
-    company: "AgriGlobal Exports",
+    company: "AgriGlobal Imports, UAE",
     img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop"
   },
   {
-    quote: "The transparency in their process gave us peace of mind. Real-time tracking, clear documentation, and proactive communication at every step.",
+    quote: "We import cotton garments from Carvia Realex for our European retail chain. The quality consistency and FSSAI-compliant packaging make them our most reliable supplier.",
     name: "Sarah Chen",
-    role: "Supply Chain Lead",
-    company: "Pacific Textiles Ltd.",
+    role: "Procurement Lead",
+    company: "Pacific Retail Group, Germany",
     img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop"
   },
   {
-    quote: "We started with a single container of seafood exports. Three years later, they manage our entire global distribution network.",
+    quote: "We started with a trial order of frozen shrimp. Three years later, Carvia Realex supplies our entire seafood range across Southeast Asia. Exceptional quality every time.",
     name: "James O'Brien",
     role: "CEO",
-    company: "OceanFresh Trading",
+    company: "OceanFresh Trading, Singapore",
     img: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=200&auto=format&fit=crop"
   },
   {
-    quote: "Their coconut and coir export division helped us scale from local retail to wholesale distribution in Europe within 6 months.",
+    quote: "Their coir and coconut products helped us scale from a small UK importer to a major European distributor. Reliable quality, competitive pricing, and excellent communication.",
     name: "Devendra K.",
     role: "Founder",
-    company: "Kerala Coir Works",
+    company: "CocoNature UK Ltd.",
     img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop"
   },
   {
-    quote: "Managing handicraft exports requires careful handling of fragile goods. Carvia Realex ensures zero damage shipments every single time.",
+    quote: "The brass and wooden handicrafts from Carvia Realex are beautifully crafted and always arrive in perfect condition. Our boutique customers love every piece.",
     name: "Priya Sharma",
     role: "Managing Partner",
-    company: "BrassCraft India",
+    company: "ArtHaus Imports, Netherlands",
     img: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop"
   },
   {
-    quote: "Reliable logistics partners are rare. Their end-to-end supply chain integration has allowed us to focus purely on procurement.",
+    quote: "As a bulk importer of fresh vegetables and fruits, Carvia Realex's phytosanitary compliance and cold-chain packaging is exactly what we need. Highly recommended.",
     name: "Michael Chang",
-    role: "Global Procurement Head",
-    company: "Apex Imports NY",
+    role: "Head of Sourcing",
+    company: "Apex Fresh Markets, USA",
     img: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=200&auto=format&fit=crop"
   }
 ];

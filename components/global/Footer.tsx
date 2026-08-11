@@ -27,12 +27,12 @@ export function Footer() {
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-12 border-b border-white/10 pb-10">
             <div className="text-left">
               <h2 className="text-3xl lg:text-5xl font-bold text-white leading-tight">
-                Ready to Move<br />Your Products?
+                Ready to Source<br />Premium Exports?
               </h2>
             </div>
             <div className="flex flex-col items-start lg:items-end gap-6 text-left lg:text-right">
               <p className="text-white text-lg max-w-xl">
-                Get a tailored logistics quote within 24 hours. Our export specialists will analyze your product category, destination, and volume to recommend the most efficient route.
+                Tell us what you need. Our export specialists will source, inspect, document, and deliver premium goods directly to your destination — within your timeline and budget.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
                 <Button href="#contact" variant="primary" className="hover:gap-4 transition-all text-sm">
@@ -56,7 +56,7 @@ export function Footer() {
                 </div>
               </div>
               <p className="text-[#031E3C]/90 text-sm leading-relaxed mb-6">
-                Global logistics and supply chain solutions connecting premium Indian exports to markets worldwide.
+                Global export solutions connecting premium produce and products to markets worldwide.
               </p>
               <div className="flex gap-3">
                 <a href="#" aria-label="LinkedIn" className="w-9 h-9 rounded-full bg-[#031E3C]/5 text-[#031E3C] flex items-center justify-center hover:bg-brand-accent hover:text-white transition-colors">
@@ -100,7 +100,7 @@ export function Footer() {
               <ul className="flex flex-col gap-4">
                 <li className="text-[#031E3C]/90 text-sm">info@cariarealex.com</li>
                 <li className="text-[#031E3C]/90 text-sm">+91 98XXX XXXXX</li>
-                <li className="text-[#031E3C]/90 text-sm leading-relaxed">Carvia Realex Pvt. Ltd.<br />Export Promotion Zone<br />India</li>
+                <li className="text-[#031E3C]/90 text-sm leading-relaxed">Carvia Realex Pvt. Ltd.<br />Export Promotion Zone</li>
               </ul>
             </div>
           </div>

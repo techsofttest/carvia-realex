@@ -6,10 +6,10 @@ import { Button } from "@/components/ui/Button";
 import { BlurReveal } from "@/components/ui/ScrollReveal";
 
 const processSlides = [
-  { num: "01", title: "Source & Inspect", desc: "We identify premium raw materials and conduct rigorous quality checks before procurement." },
-  { num: "02", title: "Pack & Document", desc: "Expert packaging meets international standards with complete customs documentation." },
-  { num: "03", title: "Ship & Track", desc: "Multi-modal freight solutions with real-time tracking across air, sea, and land." },
-  { num: "04", title: "Deliver & Confirm", desc: "Last-mile coordination with delivery confirmation and post-shipment support." },
+  { num: "01", title: "Inquiry & Sourcing", desc: "Share your product requirements and destination. We identify and source the finest quality goods directly from verified farms, fisheries, and artisan units." },
+  { num: "02", title: "Quality Inspection & Packaging", desc: "Every product batch undergoes rigorous quality checks and is packed to international export standards, preserving freshness, integrity, and compliance." },
+  { num: "03", title: "Export Documentation & Compliance", desc: "We handle all customs documentation, certificates of origin, phytosanitary and food safety certifications — ensuring smooth clearance at any global port." },
+  { num: "04", title: "Shipment & Delivery", desc: "Your consignment is dispatched via sea, air, or land freight and delivered to your warehouse or port with full tracking and post-shipment support." },
 ];
 
 export function Process() {
@@ -38,7 +38,7 @@ export function Process() {
           <BlurReveal className="lg:col-span-4 self-start">
             {/* <div className="text-[#031E3C] text-sm font-bold uppercase tracking-[0.2em] mb-4">Our Process</div> */}
             <h2 className="text-3xl lg:text-4xl font-bold text-[#031E3C] leading-tight mb-6">
-              How We Deliver<br />Peace of Mind
+              How We Export<br />Your Goods
             </h2>
             {/* <p className="text-[#031E3C]/70 text-base lg:text-lg leading-relaxed max-w-md">
               We manage every step of the export journey, ensuring your cargo meets international standard procedures from start to finish.
@@ -62,7 +62,7 @@ export function Process() {
 
                   <div className="flex items-center gap-3">
                     <Button onClick={() => scrollTo("#contact")} variant="dark">
-                      Learn More
+                      Get Started
                     </Button>
                   </div>
                 </div>

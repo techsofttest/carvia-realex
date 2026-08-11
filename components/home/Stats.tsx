@@ -5,12 +5,12 @@ import Image from "next/image";
 import { BlurReveal } from "@/components/ui/ScrollReveal";
 
 const stats = [
-  { value: "100%", label: "Cargo Safety Commitment" },
+  { value: "40+", label: "Countries Reached" },
   { value: "5+", label: "Export Categories" },
-  { value: "24/7", label: "Real-Time Tracking Support" },
-  { value: "Fast", label: "Customs Clearance Setup" },
-  { value: "Direct", label: "Sourced from Farms" },
-  { value: "Global", label: "Freight Partnerships" },
+  { value: "500+", label: "Successful Exports" },
+  { value: "100%", label: "Quality Certified Exports" },
+  { value: "Direct", label: "Farm & Factory Sourced" },
+  { value: "Global", label: "Buyer Network" },
 ];
 
 export function Stats() {

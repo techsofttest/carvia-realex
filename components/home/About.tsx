@@ -32,8 +32,8 @@ export function About() {
           <BlurReveal className="mb-6 lg:mb-0">
             {/* <div className="text-[#478FDD] text-sm font-bold uppercase tracking-[0.2em] mb-4">About Carvia Realex</div> */}
             <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#031E3C] leading-[1.1] tracking-tight">
-              Your Cargo.<br />
-              Our Mission.<br />
+              Quality First.<br />
+              Globally Trusted.<br />
               Welcome to Carvia Realex.
             </h2>
           </BlurReveal>
@@ -56,20 +56,20 @@ export function About() {
             <BlurReveal delay={0.2} className="max-w-xl">
               {/* Pill Buttons */}
               <div className="flex flex-wrap gap-4 mb-8">
-                <Button onClick={() => scrollTo("#contact")} variant="primary">
-                  Track Cargo <IconArrowRight className="w-4 h-4" />
+                <Button onClick={() => scrollTo("#services")} variant="primary">
+                  Explore Our Products <IconArrowRight className="w-4 h-4" />
                 </Button>
                 <Button onClick={() => scrollTo("#contact")} variant="dark">
-                  Request Quote <IconArrowRight className="w-4 h-4" />
+                  Request Export Quote <IconArrowRight className="w-4 h-4" />
                 </Button>
               </div>
 
               {/* Company Description */}
               <p className="text-[#031E3C]/70 text-[15px] leading-relaxed mb-6">
-                Since 15+ years, Carvia Realex stands for quality, flexibility, and innovation in the logistics and export industry. We connect premium products to major global trade hubs with our extensive multi-modal freight solutions.
+                Carvia Realex Private Limited is a trusted exporter of premium agricultural produce, seafood, handicrafts, coir products, and textiles. We source directly from verified farms and artisan units to deliver to buyers across 40+ countries.
               </p>
               <p className="text-[#031E3C]/70 text-[15px] leading-relaxed">
-                Our expertise covers national and international transports, multimodal logistics, and state-of-the-art digital services to ensure your supply chain operates with absolute precision.
+                Every shipment carries our commitment to quality, authenticity, and full compliance with international trade standards — ensuring the finest produce reaches global markets without compromise.
               </p>
             </BlurReveal>
           </div>

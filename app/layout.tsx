@@ -11,8 +11,8 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Carvia Realex | Premium Global Logistics",
-  description: "Global logistics, handicrafts, agriculture, and seafood transport.",
+  title: "Carvia Realex | Premium Global Exports",
+  description: "Carvia Realex Private Limited — a trusted exporter of agriculture & food, seafood, handicrafts, coconut & coir products, and textiles to 40+ countries.",
 };
 
 export default function RootLayout({
