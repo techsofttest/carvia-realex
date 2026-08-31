@@ -47,16 +47,19 @@ export function Hero() {
   };
 
   return (
-    <section className="relative w-full h-[100dvh] lg:h-[90vh] overflow-hidden">
+    <section className="relative w-full h-[100dvh] lg:h-[80vh] overflow-hidden">
       {heroSlides.map((slide, idx) => (
         <div
           key={idx}
           className={`absolute inset-0 transition-opacity duration-1000 ${idx === heroCarousel.current ? "opacity-100 z-10" : "opacity-0 z-0"}`}
         >
           <Image src={slide.img} alt={slide.title} fill sizes="100vw" className="object-cover" priority={idx === 0} />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#031E3C]/90 via-[#031E3C]/30 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#011842]/90 via-[#011842]/30 to-transparent" />
         </div>
       ))}
+
+      {/* Top Black Gradient Overlay for Navbar Visibility */}
+      <div className="absolute top-0 left-0 right-0 h-32 bg-gradient-to-b from-black/60 to-transparent z-20 pointer-events-none" />
 
       <div className="relative z-20 h-full flex items-center max-w-7xl mx-auto px-6 lg:px-8 pt-20">
         <div className="max-w-3xl">

@@ -60,17 +60,17 @@ export function Products() {
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <BlurReveal className="text-center max-w-2xl mx-auto mb-16">
           {/* <div className="text-[#478FDD] text-sm font-bold uppercase tracking-[0.2em] mb-4">Our Products</div> */}
-          <h2 className="text-3xl lg:text-4xl font-bold text-[#031E3C] leading-tight">Our Products by Category</h2>
+          <h2 className="text-3xl lg:text-4xl font-bold text-[#011842] leading-tight">Our Products by Category</h2>
         </BlurReveal>
 
         {/* Carousel Viewport Container */}
         <div className="relative px-2 lg:px-6">
           {/* Controls */}
-          <button onClick={scrollPrev} className="absolute left-0 lg:-left-6 top-1/2 -translate-y-1/2 z-20 text-[#031E3C]/50 hover:text-[#031E3C] transition-colors cursor-pointer p-1">
+          <button onClick={scrollPrev} className="absolute left-0 lg:-left-6 top-1/2 -translate-y-1/2 z-20 text-[#011842]/50 hover:text-[#011842] transition-colors cursor-pointer p-1">
             <IconChevronLeft className="w-10 h-10" />
           </button>
 
-          <button onClick={scrollNext} className="absolute right-0 lg:-right-6 top-1/2 -translate-y-1/2 z-20 text-[#031E3C]/50 hover:text-[#031E3C] transition-colors cursor-pointer p-1">
+          <button onClick={scrollNext} className="absolute right-0 lg:-right-6 top-1/2 -translate-y-1/2 z-20 text-[#011842]/50 hover:text-[#011842] transition-colors cursor-pointer p-1">
             <IconChevronRight className="w-10 h-10" />
           </button>
 
@@ -85,15 +85,15 @@ export function Products() {
                       </div>
                       <div className="py-4 flex flex-col flex-1 justify-between">
                         <div>
-                          <h3 className="text-lg font-bold text-[#031E3C] mb-3">{cat.title}</h3>
+                          <h3 className="text-lg font-bold text-[#011842] mb-3">{cat.title}</h3>
                           <ul className="flex flex-wrap gap-2 mb-6">
                             {cat.items.slice(0, 4).map((item, i) => (
-                              <li key={i} className="text-[12px] font-normal tracking-wide text-[#031E3C] bg-[#031E3C]/5 px-2.5 py-1 rounded-none">
+                              <li key={i} className="text-[12px] font-normal tracking-wide text-[#011842] bg-[#011842]/5 px-2.5 py-1 rounded-none">
                                 {item}
                               </li>
                             ))}
                             {cat.items.length > 4 && (
-                              <li className="text-[12px] font-semibold tracking-wide text-[#031E3C]/40 px-2.5 py-1">+{cat.items.length - 4} more</li>
+                              <li className="text-[12px] font-semibold tracking-wide text-[#011842]/40 px-2.5 py-1">+{cat.items.length - 4} more</li>
                             )}
                           </ul>
                         </div>

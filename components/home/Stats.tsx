@@ -36,10 +36,10 @@ export function Stats() {
           <div className="grid grid-cols-3 gap-4 md:gap-8 items-center border-b border-gray-200/50 pb-8 mb-8">
             {stats.slice(0, 3).map((s, idx) => (
               <div key={idx} className="relative group px-2">
-                <div className="text-2xl md:text-3xl lg:text-4xl font-bold text-[#031E3C] tracking-tight mb-2 transition-transform duration-500 group-hover:scale-105">
+                <div className="text-2xl md:text-3xl lg:text-4xl font-bold text-[#011842] tracking-tight mb-2 transition-transform duration-500 group-hover:scale-105">
                   {s.value}
                 </div>
-                <div className="text-[11px] md:text-xs font-semibold uppercase tracking-wider text-[#031E3C]/60">
+                <div className="text-[11px] md:text-xs font-semibold uppercase tracking-wider text-[#011842]/60">
                   {s.label}
                 </div>
                 {idx < 2 && (
@@ -55,10 +55,10 @@ export function Stats() {
           <div className="grid grid-cols-3 gap-4 md:gap-8 items-center">
             {stats.slice(3, 6).map((s, idx) => (
               <div key={idx} className="relative group px-2">
-                <div className="text-2xl md:text-3xl lg:text-4xl font-bold text-[#031E3C] tracking-tight mb-2 transition-transform duration-500 group-hover:scale-105">
+                <div className="text-2xl md:text-3xl lg:text-4xl font-bold text-[#011842] tracking-tight mb-2 transition-transform duration-500 group-hover:scale-105">
                   {s.value}
                 </div>
-                <div className="text-[11px] md:text-xs font-semibold uppercase tracking-wider text-[#031E3C]/60">
+                <div className="text-[11px] md:text-xs font-semibold uppercase tracking-wider text-[#011842]/60">
                   {s.label}
                 </div>
                 {idx < 2 && (

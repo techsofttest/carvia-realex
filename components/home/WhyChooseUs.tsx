@@ -19,7 +19,7 @@ export function WhyChooseUs() {
   };
 
   return (
-    <section className="w-full py-24 lg:py-32 bg-gradient-to-b from-[#031E3C] to-[#011429] text-white relative z-10">
+    <section className="w-full py-24 lg:py-32 bg-gradient-to-b from-[#011842] to-[#011429] text-white relative z-10">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
 
         {/* Centered Section Header */}

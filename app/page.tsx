@@ -1,5 +1,3 @@
-"use client";
-
 import React from "react";
 import { Header } from "@/components/global/Header";
 import { Hero } from "@/components/home/Hero";
@@ -14,7 +12,7 @@ import { Footer } from "@/components/global/Footer";
 
 export default function Home() {
   return (
-    <div className="flex flex-col w-full font-sans antialiased text-[#031E3C] bg-white">
+    <div className="flex flex-col w-full font-sans antialiased text-[#011842] bg-white">
       {/* Earth background overlay */}
       <div
         className="fixed inset-0 z-0 pointer-events-none opacity-[0.03]"

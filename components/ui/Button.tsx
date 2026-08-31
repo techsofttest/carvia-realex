@@ -5,7 +5,7 @@ type ButtonProps = {
   variant?: "primary" | "secondary" | "dark" | "outline";
   size?: "sm" | "md" | "lg";
   className?: string;
-  onClick?: () => void;
+  onClick?: (event: React.MouseEvent<HTMLButtonElement | HTMLAnchorElement>) => void;
   href?: string;
 };
 
@@ -20,7 +20,7 @@ export function Button({ children, variant = "primary", size = "lg", className =
 
   const variantStyles = {
     primary: "bg-brand-accent hover:bg-brand-mid text-white hover:shadow-lg",
-    secondary: "bg-brand-accent/10 hover:bg-brand-accent/20 text-brand-accent",
+    secondary: "border-2 border-brand-accent hover:bg-brand-accent/5 text-brand-accent bg-transparent",
     dark: "bg-brand-accent hover:bg-brand-mid text-white hover:shadow-lg",
     outline: "border border-brand-accent/30 hover:bg-brand-accent/5 text-brand-accent",
   };

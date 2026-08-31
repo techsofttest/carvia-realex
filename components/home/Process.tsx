@@ -36,11 +36,11 @@ export function Process() {
 
           {/* Left Column: Section Header */}
           <BlurReveal className="lg:col-span-4 self-start">
-            {/* <div className="text-[#031E3C] text-sm font-bold uppercase tracking-[0.2em] mb-4">Our Process</div> */}
-            <h2 className="text-3xl lg:text-4xl font-bold text-[#031E3C] leading-tight mb-6">
+            {/* <div className="text-[#011842] text-sm font-bold uppercase tracking-[0.2em] mb-4">Our Process</div> */}
+            <h2 className="text-3xl lg:text-4xl font-bold text-[#011842] leading-tight mb-6">
               How We Export<br />Your Goods
             </h2>
-            {/* <p className="text-[#031E3C]/70 text-base lg:text-lg leading-relaxed max-w-md">
+            {/* <p className="text-[#011842]/70 text-base lg:text-lg leading-relaxed max-w-md">
               We manage every step of the export journey, ensuring your cargo meets international standard procedures from start to finish.
             </p> */}
           </BlurReveal>
@@ -49,37 +49,37 @@ export function Process() {
           <div className="lg:col-span-8 flex flex-col gap-6">
             {processSlides.map((slide, idx) => (
               <BlurReveal key={idx} delay={idx * 0.1}>
-                <div className="bg-[#FAF7F2] text-[#031E3C] p-8 lg:p-10 transition-all duration-300 relative overflow-hidden border border-gray-100 rounded-none flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                <div className="bg-[#FAF7F2] text-[#011842] p-8 lg:p-10 transition-all duration-300 relative overflow-hidden border border-gray-100 rounded-none flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
 
-                {/* Left content block */}
-                <div className="flex-1 max-w-2xl">
-                  <h3 className="text-xl font-bold text-[#031E3C] mb-4">
-                    {slide.title}
-                  </h3>
-                  <p className="text-[#031E3C]/70 text-sm leading-relaxed mb-6">
-                    {slide.desc}
-                  </p>
+                  {/* Left content block */}
+                  <div className="flex-1 max-w-2xl">
+                    <h3 className="text-xl font-bold text-[#011842] mb-4">
+                      {slide.title}
+                    </h3>
+                    <p className="text-[#011842]/70 text-sm leading-relaxed mb-6">
+                      {slide.desc}
+                    </p>
 
-                  <div className="flex items-center gap-3">
-                    <Button onClick={() => scrollTo("#contact")} variant="dark">
-                      Get Started
-                    </Button>
+                    <div className="flex items-center gap-3">
+                      <Button onClick={() => scrollTo("#contact")} variant="dark">
+                        Get Started
+                      </Button>
+                    </div>
                   </div>
+
+                  {/* Right Metric detail block (Uses step number as metric to avoid new content) */}
+                  <div className="text-left md:text-right flex-shrink-0 md:min-w-[140px] border-t md:border-t-0 md:border-l border-[#011842]/10 pt-4 md:pt-0 md:pl-6 w-full md:w-auto">
+                    <div className="text-3xl lg:text-4xl font-bold text-[#011842] tracking-tight">
+                      {slide.num}
+                    </div>
+                    <div className="text-[10px] font-bold uppercase tracking-wider text-[#011842]/40 mt-1">
+                      Phase
+                    </div>
+                  </div>
+
                 </div>
-
-                {/* Right Metric detail block (Uses step number as metric to avoid new content) */}
-                <div className="text-left md:text-right flex-shrink-0 md:min-w-[140px] border-t md:border-t-0 md:border-l border-[#031E3C]/10 pt-4 md:pt-0 md:pl-6 w-full md:w-auto">
-                  <div className="text-3xl lg:text-4xl font-bold text-[#031E3C] tracking-tight">
-                    {slide.num}
-                  </div>
-                  <div className="text-[10px] font-bold uppercase tracking-wider text-[#031E3C]/40 mt-1">
-                    Phase
-                  </div>
-                </div>
-
-              </div>
-            </BlurReveal>
-          ))}
+              </BlurReveal>
+            ))}
           </div>
 
         </div>

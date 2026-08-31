@@ -31,7 +31,7 @@ export function About() {
           {/* Left Column: Headline */}
           <BlurReveal className="mb-6 lg:mb-0">
             {/* <div className="text-[#478FDD] text-sm font-bold uppercase tracking-[0.2em] mb-4">About Carvia Realex</div> */}
-            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#031E3C] leading-[1.1] tracking-tight">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#011842] leading-[1.1] tracking-tight">
               Quality First.<br />
               Globally Trusted.<br />
               Welcome to Carvia Realex.
@@ -59,16 +59,16 @@ export function About() {
                 <Button onClick={() => scrollTo("#services")} variant="primary">
                   Explore Our Products <IconArrowRight className="w-4 h-4" />
                 </Button>
-                <Button onClick={() => scrollTo("#contact")} variant="dark">
+                <Button onClick={() => scrollTo("#contact")} variant="secondary">
                   Request Export Quote <IconArrowRight className="w-4 h-4" />
                 </Button>
               </div>
 
               {/* Company Description */}
-              <p className="text-[#031E3C]/70 text-[15px] leading-relaxed mb-6">
+              <p className="text-[#011842]/70 text-[15px] leading-relaxed mb-6">
                 Carvia Realex Private Limited is a trusted exporter of premium agricultural produce, seafood, handicrafts, coir products, and textiles. We source directly from verified farms and artisan units to deliver to buyers across 40+ countries.
               </p>
-              <p className="text-[#031E3C]/70 text-[15px] leading-relaxed">
+              <p className="text-[#011842]/70 text-[15px] leading-relaxed">
                 Every shipment carries our commitment to quality, authenticity, and full compliance with international trade standards — ensuring the finest produce reaches global markets without compromise.
               </p>
             </BlurReveal>

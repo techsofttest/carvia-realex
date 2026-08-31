@@ -70,17 +70,17 @@ export function Testimonials() {
     <section id="testimonials" className="w-full py-24 lg:py-32 bg-[#F5F8FC] relative z-10">
       <div className="max-w-7xl mx-auto px-6 lg:px-8">
         <BlurReveal className="text-center max-w-2xl mx-auto mb-16">
-          <h2 className="text-3xl lg:text-4xl font-bold text-[#031E3C] leading-tight">Don't Take Our Word For It</h2>
+          <h2 className="text-3xl lg:text-4xl font-bold text-[#011842] leading-tight">Don't Take Our Word For It</h2>
         </BlurReveal>
 
         {/* Carousel Viewport Container */}
         <div className="relative px-2 lg:px-6">
           {/* Controls */}
-          <button onClick={scrollPrev} className="absolute left-0 lg:-left-6 top-1/2 -translate-y-1/2 z-20 text-[#031E3C]/50 hover:text-[#031E3C] transition-colors cursor-pointer p-1">
+          <button onClick={scrollPrev} className="absolute left-0 lg:-left-6 top-1/2 -translate-y-1/2 z-20 text-[#011842]/50 hover:text-[#011842] transition-colors cursor-pointer p-1">
             <IconChevronLeft className="w-10 h-10" />
           </button>
-          
-          <button onClick={scrollNext} className="absolute right-0 lg:-right-6 top-1/2 -translate-y-1/2 z-20 text-[#031E3C]/50 hover:text-[#031E3C] transition-colors cursor-pointer p-1">
+
+          <button onClick={scrollNext} className="absolute right-0 lg:-right-6 top-1/2 -translate-y-1/2 z-20 text-[#011842]/50 hover:text-[#011842] transition-colors cursor-pointer p-1">
             <IconChevronRight className="w-10 h-10" />
           </button>
 
@@ -92,15 +92,15 @@ export function Testimonials() {
                     <div className="bg-white p-8 lg:p-10 border border-gray-100 relative hover:shadow-xl transition-shadow rounded-none flex flex-col justify-between h-full min-h-[280px]">
                       <div>
                         <IconQuote className="w-10 h-6 text-[#478FDD]/20 mb-6" />
-                        <p className="text-[#031E3C]/80 leading-relaxed mb-8 text-[16px]">&ldquo;{t.quote}&rdquo;</p>
+                        <p className="text-[#011842]/80 leading-relaxed mb-8 text-[16px]">&ldquo;{t.quote}&rdquo;</p>
                       </div>
                       <div className="flex items-center gap-4">
                         <div className="relative w-12 h-12 rounded-full overflow-hidden flex-shrink-0">
                           <Image src={t.img} alt={t.name} fill sizes="48px" className="object-cover" />
                         </div>
                         <div>
-                          <div className="font-bold text-[#031E3C] text-sm">{t.name}</div>
-                          <div className="text-[#031E3C]/50 text-xs">{t.role}, {t.company}</div>
+                          <div className="font-bold text-[#011842] text-sm">{t.name}</div>
+                          <div className="text-[#011842]/50 text-xs">{t.role}, {t.company}</div>
                         </div>
                       </div>
                     </div>

@@ -2,8 +2,8 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #031E3C;
-  --brand-dark: #031E3C;
+  --foreground: #011842;
+  --brand-dark: #011842;
   --brand-mid: #478FDD;
   --brand-light: #80BDFF;
   --brand-accent-blue: #1E5CD6;
@@ -33,4 +33,13 @@ body {
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
+}
+
+/* Ensure hand cursor on all clickable elements */
+a,
+button,
+[role="button"],
+input[type="button"],
+input[type="submit"] {
+  cursor: pointer;
 }
