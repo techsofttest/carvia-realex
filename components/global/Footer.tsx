@@ -36,7 +36,7 @@ export function Footer() {
                 Tell us what you need. Our export specialists will source, inspect, document, and deliver premium goods directly to your destination — within your timeline and budget.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
-                <Button href="#contact" variant="primary" className="hover:gap-4 transition-all text-sm">
+                <Button href="/contact#contact" variant="primary" className="hover:gap-4 transition-all text-sm">
                   Get Your Quote Now <IconArrowRight className="w-5 h-5" />
                 </Button>
                 <Button href="mailto:info@cariarealex.com" variant="outline" className="text-white border-white hover:bg-white/10 text-sm">

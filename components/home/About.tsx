@@ -54,7 +54,7 @@ export function About() {
                 <Button onClick={() => scrollTo("#services")} variant="primary">
                   Explore Our Products <IconArrowRight className="w-4 h-4" />
                 </Button>
-                <Button onClick={() => scrollTo("#contact")} variant="secondary">
+                <Button href="/contact#contact" variant="secondary">
                   Request Export Quote <IconArrowRight className="w-4 h-4" />
                 </Button>
               </div>

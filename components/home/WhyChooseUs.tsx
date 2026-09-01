@@ -56,7 +56,7 @@ export function WhyChooseUs() {
 
         {/* Centered CTA Trigger */}
         <BlurReveal delay={0.4} className="flex justify-center mt-16">
-          <Button onClick={() => scrollTo("#contact")} variant="primary" className="hover:gap-4 transition-all">
+          <Button href="/contact#contact" variant="primary" className="hover:gap-4 transition-all">
             Start Exporting <IconArrowRight className="w-5 h-5" />
           </Button>
         </BlurReveal>

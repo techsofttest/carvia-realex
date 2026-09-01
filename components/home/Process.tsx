@@ -61,7 +61,7 @@ export function Process() {
                     </p>
 
                     <div className="flex items-center gap-3">
-                      <Button onClick={() => scrollTo("#contact")} variant="dark">
+                      <Button href="/contact#contact" variant="dark">
                         Get Started
                       </Button>
                     </div>

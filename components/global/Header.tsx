@@ -146,7 +146,7 @@ export function Header() {
           </nav>
 
           <div className="flex items-center gap-4">
-            <Button onClick={() => scrollTo("#contact")} variant="primary" className="hidden lg:inline-flex">
+            <Button href="/contact#contact" variant="primary" className="hidden lg:inline-flex">
               Get a Quote <IconArrowRight className="w-4 h-4" />
             </Button>
             <button onClick={() => setMenuOpen(!menuOpen)} className={`lg:hidden p-2 cursor-pointer ${showSolidHeader ? "text-[#011842]" : "text-white"}`}>
@@ -168,7 +168,7 @@ export function Header() {
                 {l.label}
               </button>
             ))}
-            <Button onClick={() => scrollTo("#contact")} variant="primary" className="mt-2 w-full">
+            <Button href="/contact#contact" variant="primary" className="mt-2 w-full">
               Get a Quote
             </Button>
           </div>

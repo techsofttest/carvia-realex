@@ -80,7 +80,7 @@ export function Hero() {
             <Button onClick={() => scrollTo("#services")} variant="primary" className="hover:gap-4 transition-all">
               Explore Products <IconArrowRight className="w-5 h-5" />
             </Button>
-            <Button onClick={() => scrollTo("#contact")} variant="outline" className="text-white border-white/40 hover:bg-white/10">
+            <Button href="/contact#contact" variant="outline" className="text-white border-white/40 hover:bg-white/10">
               Request a Quote
             </Button>
           </div>

@@ -28,7 +28,7 @@ export function AboutCTA() {
             Get in touch with our commercial trade experts today to request custom quotes, shipping timelines, or sample specifications.
           </p>
           <div className="flex justify-center gap-4">
-            <Button onClick={scrollToContact} variant="primary" className="hover:gap-4 transition-all">
+            <Button href="/contact#contact" variant="primary" className="hover:gap-4 transition-all">
               Contact Our Team <IconArrowRight className="w-4 h-4" />
             </Button>
           </div>
