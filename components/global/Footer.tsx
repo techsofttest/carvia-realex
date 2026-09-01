@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { usePathname } from "next/navigation";
 import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { IconArrowRight } from "@/components/ui/Icons";
@@ -47,12 +48,12 @@ export function Footer() {
         </BlurReveal>
 
         <BlurReveal delay={0.2}>
-          <div className="bg-white p-6 lg:p-8 rounded-none mb-10 text-[#011842]">
-            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
-              <div className="lg:col-span-1">
-                <div className="flex items-center gap-3 mb-6">
-                  <div className="relative w-40 h-10 transition-transform hover:scale-105">
-                    <Image src="/logo/logo.png" alt="Carvia Realex" fill sizes="(max-width: 768px) 160px, 160px" className="object-contain object-left" />
+          <div className="bg-white px-6 lg:px-16 py-10 lg:py-16 rounded-none mb-10 text-[#011842]">
+            <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-0">
+              <div className="lg:col-span-1 lg:border-r border-gray-200 lg:pr-10">
+                <div className="flex items-start gap-3 mb-6">
+                  <div className="relative w-60 h-20 transition-transform hover:scale-105">
+                    <Image src="/logo/logo.png" alt="Carvia Realex" fill sizes="(max-width: 768px) 160px, 160px" className="object-contain object-left-top" />
                   </div>
                 </div>
                 <p className="text-[#011842]/90 text-sm leading-relaxed mb-6">
@@ -77,7 +78,7 @@ export function Footer() {
                 </div>
               </div>
 
-              <div>
+              <div className="lg:px-10 lg:border-r border-gray-200">
                 <h4 className="text-xs font-bold uppercase tracking-[0.2em] text-[#011842] mb-6">Company</h4>
                 <ul className="flex flex-col gap-3">
                   {["About Us", "Our Process", "Services", "Careers", "News"].map((item) => (
@@ -86,7 +87,7 @@ export function Footer() {
                 </ul>
               </div>
 
-              <div>
+              <div className="lg:px-10 lg:border-r border-gray-200">
                 <h4 className="text-xs font-bold uppercase tracking-[0.2em] text-[#011842] mb-6">Export Categories</h4>
                 <ul className="flex flex-col gap-3">
                   {["Agriculture & Food", "Seafood", "Textiles", "Handicrafts", "Coconut & Coir"].map((item) => (
@@ -95,12 +96,11 @@ export function Footer() {
                 </ul>
               </div>
 
-              <div>
+              <div className="lg:pl-10">
                 <h4 className="text-xs font-bold uppercase tracking-[0.2em] text-[#011842] mb-6">Contact</h4>
                 <ul className="flex flex-col gap-4">
-                  <li className="text-[#011842]/90 text-sm">info@cariarealex.com</li>
-                  <li className="text-[#011842]/90 text-sm">+91 98XXX XXXXX</li>
-                  <li className="text-[#011842]/90 text-sm leading-relaxed">Carvia Realex Pvt. Ltd.<br />Export Promotion Zone</li>
+                  <li className="text-[#011842]/90 text-sm">connectcarviarealex@gmail.com</li>
+                  <li className="text-[#011842]/90 text-sm leading-relaxed">39/492 A1, Vadickal Jn., Thiruvangad,<br />Temple Gate, Thalassery, Kannur,<br />Kerala, India - 670102</li>
                 </ul>
               </div>
             </div>

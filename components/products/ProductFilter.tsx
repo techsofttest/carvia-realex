@@ -51,19 +51,31 @@ export function ProductFilter({
           Categories
         </label>
         <ul className="flex flex-wrap lg:flex-col gap-1">
-          {categories.map((cat) => (
-            <li key={cat} className="w-full border-b border-gray-200 last:border-b-0 pb-1">
-              <button
-                onClick={() => onCategorySelect(cat)}
-                className={`w-full text-left py-2 px-3 text-sm font-semibold tracking-wide transition-all rounded-[4px] cursor-pointer ${selectedCategory === cat
-                  ? "text-[#011842] bg-gray-100 font-extrabold"
-                  : "text-gray-900 hover:text-[#011842] hover:bg-gray-100"
-                  }`}
-              >
-                {cat}
-              </button>
-            </li>
-          ))}
+          {categories.map((cat) => {
+            const isSelected = selectedCategory === cat;
+            return (
+              <li key={cat} className="w-full border-b border-gray-200 last:border-b-0 py-0.5">
+                <label
+                  className="flex items-center gap-3 w-full text-left py-1.5 px-2 text-sm font-semibold tracking-wide transition-all rounded-[4px] cursor-pointer hover:bg-gray-50 group"
+                >
+                  <input
+                    type="checkbox"
+                    checked={isSelected}
+                    onChange={() => onCategorySelect(cat)}
+                    className="w-4 h-4 rounded border-gray-300 text-[#011842] focus:ring-[#011842] accent-[#011842] cursor-pointer"
+                  />
+                  <span
+                    className={`transition-colors ${isSelected
+                      ? "text-[#011842] font-bold"
+                      : "text-gray-900 group-hover:text-[#011842]"
+                      }`}
+                  >
+                    {cat}
+                  </span>
+                </label>
+              </li>
+            );
+          })}
         </ul>
       </div>
     </div>

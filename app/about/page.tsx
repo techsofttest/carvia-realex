@@ -12,7 +12,7 @@ export default function AboutPage() {
       <AboutStory />
       <AboutValues />
       <AboutCertifications />
-      <AboutCTA />
+      {/* <AboutCTA /> */}
     </div>
   );
 }

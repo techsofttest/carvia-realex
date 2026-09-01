@@ -1,13 +1,23 @@
 "use client";
 
-import React, { useState, useMemo } from "react";
+import React, { useState, useMemo, useEffect } from "react";
+import { useSearchParams } from "next/navigation";
 import { ProductCard } from "./ProductCard";
 import { ProductFilter } from "./ProductFilter";
 import { categories, products, Product } from "./data";
 
 export function ProductCatalog() {
+  const searchParams = useSearchParams();
+  const categoryParam = searchParams.get("category");
+  
   const [selectedCategory, setSelectedCategory] = useState("All Categories");
   const [searchQuery, setSearchQuery] = useState("");
+
+  useEffect(() => {
+    if (categoryParam) {
+      setSelectedCategory(categoryParam);
+    }
+  }, [categoryParam]);
 
   const filteredProducts = useMemo(() => {
     return products.filter((p) => {
@@ -19,10 +29,6 @@ export function ProductCatalog() {
       return matchesCategory && matchesSearch;
     });
   }, [selectedCategory, searchQuery]);
-
-  const handlePostEnquiry = (productName: string) => {
-    window.location.href = `/#contact?product=${encodeURIComponent(productName)}`;
-  };
 
   return (
     <div className="w-full min-h-screen bg-white pt-16 lg:pt-24 pb-20">
@@ -64,7 +70,6 @@ export function ProductCatalog() {
                   <ProductCard
                     key={p.id}
                     product={p}
-                    onEnquiry={handlePostEnquiry}
                   />
                 ))}
               </div>

@@ -7,9 +7,10 @@ type ButtonProps = {
   className?: string;
   onClick?: (event: React.MouseEvent<HTMLButtonElement | HTMLAnchorElement>) => void;
   href?: string;
+  type?: "button" | "submit" | "reset";
 };
 
-export function Button({ children, variant = "primary", size = "lg", className = "", onClick, href }: ButtonProps) {
+export function Button({ children, variant = "primary", size = "lg", className = "", onClick, href, type }: ButtonProps) {
   const baseStyle = "inline-flex items-center justify-center gap-2 rounded-full transition-all duration-300 select-none pointer-events-auto";
 
   const sizeStyles = {
@@ -36,7 +37,7 @@ export function Button({ children, variant = "primary", size = "lg", className =
   }
 
   return (
-    <button onClick={onClick} className={classes}>
+    <button type={type} onClick={onClick} className={classes}>
       {children}
     </button>
   );

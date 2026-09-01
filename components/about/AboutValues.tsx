@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { IconGlobe, IconShield, IconTrendingUp, IconPackage } from "@/components/ui/Icons";
 import { BlurReveal, StaggerChildren, StaggerItem } from "@/components/ui/ScrollReveal";
 
@@ -27,11 +28,21 @@ const values = [
 
 export function AboutValues() {
   return (
-    <section className="py-20 bg-gray-50 border-y border-gray-100">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+    <section className="py-20 relative overflow-hidden">
+      {/* Background Image */}
+      <div className="absolute inset-0 z-0">
+        <Image
+          src="/about/sec-bg-1.png"
+          alt="Section Background"
+          fill
+          className="object-cover"
+        />
+      </div>
+
+      <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
         <div className="text-center max-w-3xl mx-auto mb-16">
           <BlurReveal>
-            <span className="text-brand-accent text-sm font-bold uppercase tracking-[0.2em] mb-3 block">
+            <span className="text-[#011842] text-sm font-bold uppercase tracking-[0.2em] mb-3 block">
               Our Values
             </span>
             <h2 className="text-3xl md:text-4xl font-bold text-[#011842] tracking-tight">

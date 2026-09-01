@@ -89,18 +89,26 @@ export function Testimonials() {
               {testimonials.map((t, i) => (
                 <div key={i} className="flex-[0_0_100%] md:flex-[0_0_50%] lg:flex-[0_0_33.333333%] flex-shrink-0 px-3">
                   <BlurReveal delay={i * 0.1} className="h-full">
-                    <div className="bg-white p-8 lg:p-10 border border-gray-100 relative hover:shadow-xl transition-shadow rounded-none flex flex-col justify-between h-full min-h-[280px]">
-                      <div>
-                        <IconQuote className="w-10 h-6 text-[#478FDD]/20 mb-6" />
-                        <p className="text-[#011842]/80 leading-relaxed mb-8 text-[16px]">&ldquo;{t.quote}&rdquo;</p>
+                    <div className="bg-white p-8 lg:p-10 border border-[#1E5CD6]/20 relative hover:shadow-xl transition-all duration-300 rounded-none flex flex-col justify-between h-full min-h-[280px] group overflow-hidden">
+                      {/* Background SVG Pattern */}
+                      <div
+                        className="absolute inset-0 opacity-[0.15] pointer-events-none bg-repeat bg-center transition-opacity group-hover:opacity-25"
+                        style={{ backgroundImage: `url('/bg-svg/pattern.svg')` }}
+                      />
+
+                      <div className="relative z-10">
+                        <IconQuote className="w-10 h-6 text-[#478FDD]/30 mb-6 group-hover:text-[#478FDD] transition-colors" />
+                        <p className="text-[#011842]/90 leading-relaxed mb-8 text-[16px] font-normal">
+                          &ldquo;{t.quote}&rdquo;
+                        </p>
                       </div>
-                      <div className="flex items-center gap-4">
-                        <div className="relative w-12 h-12 rounded-full overflow-hidden flex-shrink-0">
+                      <div className="flex items-center gap-4 border-t border-gray-100 pt-6 relative z-10">
+                        <div className="relative w-12 h-12 rounded-full overflow-hidden flex-shrink-0 border border-gray-200">
                           <Image src={t.img} alt={t.name} fill sizes="48px" className="object-cover" />
                         </div>
                         <div>
                           <div className="font-bold text-[#011842] text-sm">{t.name}</div>
-                          <div className="text-[#011842]/50 text-xs">{t.role}, {t.company}</div>
+                          <div className="text-gray-500 text-xs font-medium">{t.role}, {t.company}</div>
                         </div>
                       </div>
                     </div>

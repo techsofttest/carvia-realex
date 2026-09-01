@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { Button } from "@/components/ui/Button";
 import { IconGlobe, IconShield, IconTrendingUp, IconPackage, IconArrowRight } from "@/components/ui/Icons";
 import { BlurReveal } from "@/components/ui/ScrollReveal";
@@ -19,8 +20,19 @@ export function WhyChooseUs() {
   };
 
   return (
-    <section className="w-full py-24 lg:py-32 bg-gradient-to-b from-[#011842] to-[#011429] text-white relative z-10">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+    <section className="w-full py-24 lg:py-32 text-white relative overflow-hidden">
+      {/* Background Image */}
+      <div className="absolute inset-0 z-0">
+        <Image
+          src="/about/sec-bg-3.png"
+          alt="Section Background"
+          fill
+          className="object-cover"
+        />
+        <div className="absolute inset-0 bg-[#011842]/45" />
+      </div>
+
+      <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
 
         {/* Centered Section Header */}
         <BlurReveal className="text-center max-w-2xl mx-auto mb-16">

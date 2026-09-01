@@ -6,6 +6,7 @@ export interface Product {
   origin: string;
   packing: string;
   img: string;
+  images?: string[];
 }
 
 export const categories = [
@@ -26,7 +27,12 @@ export const products: Product[] = [
     spec: "Traditional Long Grain, Aged 2 Years, moisture < 12%",
     origin: "Haryana/Punjab, India",
     packing: "10kg, 20kg, 50kg Non-Woven/PP Bags",
-    img: "https://images.unsplash.com/photo-1586201375761-83865001e31c?q=80&w=600&auto=format&fit=crop"
+    img: "https://images.unsplash.com/photo-1586201375761-83865001e31c?q=80&w=600&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1586201375761-83865001e31c?q=80&w=600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1536304993881-ff6e9eefa2a6?q=80&w=600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?q=80&w=600&auto=format&fit=crop"
+    ]
   },
   {
     id: "wheat-sharbati",
@@ -35,7 +41,11 @@ export const products: Product[] = [
     spec: "High gluten, golden grain, moisture < 12%",
     origin: "Madhya Pradesh, India",
     packing: "50kg Jute/PP Bags",
-    img: "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?q=80&w=600&auto=format&fit=crop"
+    img: "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?q=80&w=600&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?q=80&w=600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1501430654243-c934cec2e1c0?q=80&w=600&auto=format&fit=crop"
+    ]
   },
   {
     id: "red-onions",
@@ -44,7 +54,11 @@ export const products: Product[] = [
     spec: "Size: 45mm - 55mm+, well-cured, sound quality",
     origin: "Maharashtra, India",
     packing: "10kg, 20kg, 25kg Mesh Bags",
-    img: "https://images.unsplash.com/photo-1618220179428-22790b461013?q=80&w=600&auto=format&fit=crop"
+    img: "https://images.unsplash.com/photo-1618220179428-22790b461013?q=80&w=600&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1618220179428-22790b461013?q=80&w=600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1508747703725-719777637510?q=80&w=600&auto=format&fit=crop"
+    ]
   },
   {
     id: "spices-turmeric",
@@ -53,7 +67,11 @@ export const products: Product[] = [
     spec: "High curcumin index, double polished, premium grade",
     origin: "Andhra Pradesh/Kerala, India",
     packing: "25kg, 50kg Multi-layer Paper/PP Bags",
-    img: "https://images.unsplash.com/photo-1596797038530-2c107229654b?q=80&w=600&auto=format&fit=crop"
+    img: "https://images.unsplash.com/photo-1596797038530-2c107229654b?q=80&w=600&auto=format&fit=crop",
+    images: [
+      "https://images.unsplash.com/photo-1596797038530-2c107229654b?q=80&w=600&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1599940824399-b87987ceb72a?q=80&w=600&auto=format&fit=crop"
+    ]
   },
   
   // Seafood

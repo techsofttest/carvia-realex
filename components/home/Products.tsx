@@ -11,27 +11,27 @@ const services = [
   {
     title: "Handicrafts & Home Décor",
     items: ["Wooden Handicrafts", "Brass Items", "Bamboo Products", "Decorative Items"],
-    img: "/categories/handicrafts_decor.png"
+    img: "/category/handicrafts_decor.png"
   },
   {
     title: "Agriculture & Food",
     items: ["Rice (Basmati & Non-Basmati)", "Wheat", "Pulses", "Sugar", "Fresh Fruits", "Fresh Vegetables", "Onions", "Potatoes", "Spices", "Tea", "Coffee"],
-    img: "/categories/agro_food.png"
+    img: "/category/agro_food.png"
   },
   {
     title: "Seafood",
     items: ["Frozen Shrimp", "Fish", "Crab", "Squid", "Cuttlefish"],
-    img: "/categories/seafood_export.png"
+    img: "/category/seafood_export.png"
   },
   {
     title: "Coconut & Coir Products",
     items: ["Coir Fiber", "Coco Peat", "Coir Mats", "Coconut", "Coconut Oil", "Activated Carbon"],
-    img: "/categories/coconut_coir.png"
+    img: "/category/coconut_coir.png"
   },
   {
     title: "Textiles & Garments",
     items: ["Cotton Garments", "T-Shirts", "Uniforms"],
-    img: "/categories/textiles_garments.png"
+    img: "/category/textiles_garments.png"
   }
 ];
 
@@ -98,7 +98,7 @@ export function Products() {
                           </ul>
                         </div>
                         <Button
-                          onClick={() => scrollTo("#contact")}
+                          href={`/products?category=${encodeURIComponent(cat.title)}`}
                           variant="primary"
                           size="sm"
                           className="self-start"

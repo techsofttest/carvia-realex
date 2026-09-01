@@ -15,15 +15,10 @@ export function About() {
   return (
     <section id="about" className="w-full py-24 lg:py-32 bg-white relative overflow-hidden z-10">
       {/* Concentric Curves Overlay (Emons-style) in our brand colors */}
-      <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        <svg className="absolute w-[180%] h-[180%] -left-[20%] -bottom-[40%] text-[#478FDD]/15" viewBox="0 0 1000 1000" fill="none" stroke="currentColor" strokeWidth="1.5">
-          <circle cx="200" cy="800" r="180" strokeDasharray="6 6" />
-          <circle cx="200" cy="800" r="320" />
-          <circle cx="200" cy="800" r="480" />
-          <circle cx="200" cy="800" r="640" />
-          <circle cx="200" cy="800" r="800" />
-        </svg>
-      </div>
+      <div
+        className="absolute inset-0 opacity-[0.2] pointer-events-none bg-no-repeat bg-left-bottom"
+        style={{ backgroundImage: `url('/bg-svg/pattern3.svg')`, backgroundSize: "50%" }}
+      />
 
       <div className="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-end">
